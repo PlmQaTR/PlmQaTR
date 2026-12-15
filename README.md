@@ -4,7 +4,7 @@ I'm an **Applied AI diploma student at Temasek Polytechnic, Singapore**. I build
 
 - 🎯 Looking for: an AI or software internship
 - 🌐 Portfolio: [plmqatr.github.io/portfolio](https://plmqatr.github.io/portfolio/)
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/roy-neo-5700ab368) or royneo787@gmail.com
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/roy-neo-5700ab368)
 
 ### Projects
 
